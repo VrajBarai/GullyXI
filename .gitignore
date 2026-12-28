@@ -1,0 +1,28 @@
+# Frontend
+node_modules/
+dist/
+coverage/
+
+# Backend
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
