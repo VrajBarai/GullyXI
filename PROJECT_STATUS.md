@@ -54,3 +54,18 @@ This ordering is a working proposal, not a dated calendar. Available time is 3�
 Validate local tools (Windows): `java -version`, `node -v`, `npm -v`, `git --version`, `psql --version` (if installed). Confirm submission year for dated planning. Create a repository with `frontend/`, `backend/`, `docs/` and root status/README/.gitignore; copy this documentation into the indicated paths. Select supported framework/tool versions from official sources at setup, then bootstrap the React JavaScript and Spring Boot applications and a PostgreSQL connection. Keep the initial implementation small and test it locally. Do not introduce Redis, Kafka or deployment infrastructure yet.
 
 Proposed initial documentation commit: `docs: establish GullyXI requirements baseline`. Update this file at each major milestone with verified work, tests, open issues and next task.
+
+## Checkpoint — 29 December 2026
+
+- Sprint 0 Task 05: Completed.
+- React JavaScript and Spring Boot 4.2.1 configured.
+- PostgreSQL 18 and dedicated database user configured.
+- Flyway migration V1 verified.
+- REST API and frontend-backend integration verified.
+- Backend tests, frontend lint and build passed.
+- Foundation merged into main and pushed to GitHub.
+- Roadmap compressed to approximately one month.
+- Detailed architecture and database design will be incremental.
+- Security and performance testing remain pending.
+
+Next: Sprint 1 — Authentication and Authorization.
